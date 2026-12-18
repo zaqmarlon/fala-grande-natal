@@ -4,6 +4,7 @@ services:
     command: ["python", "/app/webhook.py"]
     volumes:
       - ./webhook.py:/app/webhook.py:ro
+      - g4-data:/data
     networks:
       - g1
 
@@ -11,3 +12,6 @@ networks:
   g1:
     external: true
     name: fala-g1
+
+volumes:
+  g4-data:

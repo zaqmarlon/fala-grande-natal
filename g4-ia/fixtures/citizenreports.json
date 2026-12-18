@@ -1,0 +1,1552 @@
+[
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-48",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "outro"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 48: manutenção de espaço público em exercício. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.238,
+          -5.881
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-16",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transporte"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 16: itinerário alternativo de demonstração. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.215,
+          -5.742
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-23",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "saude"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 23: horário de atendimento usado em demonstração. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.191,
+          -5.786
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-18",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transporte"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 18: informação de chegada usada em exercício. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.197,
+          -5.872
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-47",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "outro"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 47: mobiliário público em demonstração fictícia. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.257,
+          -5.828
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-50",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "outro"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 50: serviço municipal em situação inteiramente simulada. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.187,
+          -5.84
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-32",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "seguranca"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 32: travessia em exercício de segurança viária. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.242,
+          -5.853
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-38",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "seguranca"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 38: acesso a espaço público em teste de demonstração. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.236,
+          -5.879
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-13",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transporte"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 13: linha urbana simulada em demonstração. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.276,
+          -5.8
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-25",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "saude"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 25: acessibilidade de equipamento em caso de teste. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.199,
+          -5.793
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-09",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transito"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 09: cruzamento incluído em exercício de demonstração. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.174,
+          -5.845
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-33",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "seguranca"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 33: sinalização preventiva em demonstração fictícia. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.229,
+          -5.799
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-34",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "seguranca"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 34: visibilidade de cruzamento em cenário de teste. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.175,
+          -5.785
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-29",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "saude"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 29: rota até serviço de saúde em cenário hipotético. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.274,
+          -5.749
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-12",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transporte"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 12: parada de ônibus usada como exemplo de teste. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.222,
+          -5.868
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-36",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "seguranca"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 36: iluminação de parada em caso fictício. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.177,
+          -5.814
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-49",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "outro"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 49: sinalização de equipamento urbano em exemplo. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.265,
+          -5.877
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-42",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "outro"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 42: coleta de resíduos em cenário fictício. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.177,
+          -5.841
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-21",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "saude"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 21: demanda de unidade de saúde em exercício fictício. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.278,
+          -5.848
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-43",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "outro"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 43: conservação de praça em exercício simulado. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.186,
+          -5.783
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-24",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "saude"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 24: orientação de unidade em exemplo hipotético. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.261,
+          -5.749
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-37",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "seguranca"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 37: ponto de atenção viária em exercício hipotético. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.253,
+          -5.873
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-03",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transito"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 03: travessia elevada em situação hipotética. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.248,
+          -5.823
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-44",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "outro"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 44: acessibilidade de calçada em caso hipotético. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.257,
+          -5.753
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-31",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "seguranca"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 31: iluminação pública em cenário hipotético. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.209,
+          -5.785
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-26",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "saude"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 26: disponibilidade de serviço em cenário fictício. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.227,
+          -5.763
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-01",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transito"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 01: sinalização horizontal em cenário simulado. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.238,
+          -5.763
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-02",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transito"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 02: fluxo de veículos fictício próximo a uma avenida. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.251,
+          -5.885
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-05",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transito"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 05: faixa de pedestres usada como exemplo. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.252,
+          -5.832
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-10",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transito"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 10: faixa de retenção usada como exemplo. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.251,
+          -5.775
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-04",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transito"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 04: semáforo incluído em uma demonstração. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.229,
+          -5.787
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-11",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transporte"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 11: horário de ônibus fictício para exercício. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.215,
+          -5.859
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-46",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "outro"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 46: drenagem urbana em cenário de teste. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.2,
+          -5.77
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-35",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "seguranca"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 35: rota segura usada como exemplo simulado. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.223,
+          -5.824
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-30",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "saude"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 30: agendamento de demonstração sem paciente real. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.176,
+          -5.783
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-19",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transporte"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 19: integração entre linhas em caso de teste. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.277,
+          -5.869
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-22",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "saude"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 22: acesso a serviço de saúde em cenário simulado. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.215,
+          -5.755
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-41",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "outro"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 41: limpeza urbana em exemplo de demonstração. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.228,
+          -5.767
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-07",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transito"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 07: sinalização vertical em cenário de teste. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.19,
+          -5.887
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-14",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transporte"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 14: intervalo entre veículos em cenário hipotético. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.176,
+          -5.78
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-08",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transito"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 08: congestionamento fictício em horário de pico. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.249,
+          -5.864
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-39",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "seguranca"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 39: sinalização de área em cenário simulado. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.279,
+          -5.883
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-20",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transporte"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 20: sinalização de parada em exemplo fictício. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.231,
+          -5.785
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-15",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transporte"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 15: acessibilidade de parada em caso fictício. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.239,
+          -5.843
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-27",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "saude"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 27: sinalização de unidade em exercício simulado. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.252,
+          -5.747
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-28",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "saude"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 28: informação de atendimento usada como exemplo. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.239,
+          -5.798
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-06",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transito"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 06: desvio temporário hipotético. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.182,
+          -5.775
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-45",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "outro"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 45: poda de árvore em exemplo sem ocorrência real. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.179,
+          -5.799
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-17",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "transporte"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 17: lotação de ônibus em cenário simulado. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.239,
+          -5.837
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  },
+  {
+    "id": "urn:ngsi-ld:CitizenReport:G4:template-40",
+    "type": "CitizenReport",
+    "theme": {
+      "type": "Property",
+      "value": "seguranca"
+    },
+    "description": {
+      "type": "Property",
+      "value": "DADO SINTÉTICO 40: circulação de pedestres em exemplo fictício. Não corresponde a ocorrência real."
+    },
+    "channel": {
+      "type": "Property",
+      "value": "teste-sintetico"
+    },
+    "municipality": {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:Municipality:Natal"
+    },
+    "location": {
+      "type": "GeoProperty",
+      "value": {
+        "type": "Point",
+        "coordinates": [
+          -35.246,
+          -5.875
+        ]
+      }
+    },
+    "@context": "http://g1-context/context.jsonld"
+  }
+]
