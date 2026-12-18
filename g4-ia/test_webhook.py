@@ -165,6 +165,141 @@ class WebhookTest(unittest.TestCase):
         self.assertEqual(status, 400)
         self.assertIn("between 1 and 100", response["error"])
 
+    def test_summary_endpoint_sends_latest_ten_and_publishes_schema_entity(self):
+        for index in range(12):
+            report = {
+                "id": f"urn:ngsi-ld:CitizenReport:Natal:{index}",
+                "type": "CitizenReport",
+                "theme": {"type": "Property", "value": "transito"},
+                "description": {
+                    "type": "Property",
+                    "value": f"synthetic report {index}",
+                },
+                "municipality": {
+                    "type": "Relationship",
+                    "object": "urn:ngsi-ld:Municipality:Natal",
+                },
+            }
+            notification = {
+                "type": "Notification",
+                "subscriptionId": (
+                    "urn:ngsi-ld:Subscription:G4:CitizenReport:natal"
+                ),
+                "data": [report],
+            }
+            self.assertEqual(
+                self.post(
+                    "/notifications",
+                    json.dumps(notification).encode(),
+                )[0],
+                204,
+            )
+
+        with (
+            patch(
+                "webhook.summarize_with_groq",
+                return_value="Resumo sintético dos relatos.",
+            ) as summarize,
+            patch("webhook.publish_discussion_summary") as publish,
+        ):
+            status, _ = self.post("/summaries", b"")
+
+        self.assertEqual(status, 201)
+        reports = summarize.call_args.args[0]
+        self.assertEqual(len(reports), 10)
+        self.assertEqual(
+            reports[0]["description"], "synthetic report 11"
+        )
+        self.assertEqual(set(reports[0]), {"theme", "description"})
+
+        entity = publish.call_args.args[0]
+        self.assertEqual(entity["type"], "DiscussionSummary")
+        self.assertEqual(entity["scope"]["value"], "intra")
+        self.assertEqual(
+            entity["municipality"]["object"],
+            "urn:ngsi-ld:Municipality:Natal",
+        )
+        self.assertEqual(
+            entity["summary"]["value"], "Resumo sintético dos relatos."
+        )
+
+    def test_summaries_requires_groq_api_key(self):
+        report = {
+            "type": "CitizenReport",
+            "theme": {"type": "Property", "value": "transito"},
+            "description": {"type": "Property", "value": "Teste"},
+            "municipality": {
+                "type": "Relationship",
+                "object": "urn:ngsi-ld:Municipality:Natal",
+            },
+        }
+        notification = {
+            "type": "Notification",
+            "subscriptionId": "urn:ngsi-ld:Subscription:G4:CitizenReport:natal",
+            "data": [report],
+        }
+        self.post("/notifications", json.dumps(notification).encode())
+
+        with patch.dict(os.environ, {"GROQ_API_KEY": ""}):
+            status, _ = self.post("/summaries", b"")
+
+        self.assertEqual(status, 503)
+
+    def test_groq_input_redacts_common_identifiers_and_omits_entity_ids(self):
+        reports = [{
+            "id": "urn:ngsi-ld:CitizenReport:Natal:private",
+            "theme": {"type": "Property", "value": "outro"},
+            "description": {
+                "type": "Property",
+                "value": (
+                    "Contato 99999-1234, teste@example.com, "
+                    "CPF 123.456.789-00, perfil @pessoa"
+                ),
+            },
+            "reporterPseudonym": {
+                "type": "Property",
+                "value": "pseudonym-should-not-be-sent",
+            },
+        }]
+
+        prepared = webhook.prepare_reports_for_groq(reports)
+
+        self.assertEqual(set(prepared[0]), {"theme", "description"})
+        self.assertNotIn("teste@example.com", prepared[0]["description"])
+        self.assertNotIn("99999-1234", prepared[0]["description"])
+        self.assertNotIn("123.456.789-00", prepared[0]["description"])
+        self.assertNotIn("@pessoa", prepared[0]["description"])
+        self.assertNotIn("private", json.dumps(prepared))
+        self.assertNotIn("pseudonym-should-not-be-sent", json.dumps(prepared))
+
+    def test_summary_rejects_mixed_municipalities_before_calling_groq(self):
+        for municipality in ("Natal", "Parnamirim"):
+            notification = {
+                "type": "Notification",
+                "subscriptionId": (
+                    "urn:ngsi-ld:Subscription:G4:CitizenReport:natal"
+                ),
+                "data": [{
+                    "type": "CitizenReport",
+                    "theme": {"type": "Property", "value": "transito"},
+                    "description": {
+                        "type": "Property",
+                        "value": "Relato sintético",
+                    },
+                    "municipality": {
+                        "type": "Relationship",
+                        "object": f"urn:ngsi-ld:Municipality:{municipality}",
+                    },
+                }],
+            }
+            self.post("/notifications", json.dumps(notification).encode())
+
+        with patch("webhook.summarize_with_groq") as summarize:
+            status, _ = self.post("/summaries", b"")
+
+        self.assertEqual(status, 409)
+        summarize.assert_not_called()
+
     def test_receives_citizen_report(self):
         self.assert_notification_received("CitizenReport")
 

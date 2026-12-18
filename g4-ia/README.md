@@ -43,6 +43,41 @@ docker compose exec -T g4-ia python -c \
 O serviço não publica a porta 8000 no host; mantenha esse endpoint restrito à
 rede interna, pois os payloads podem conter relatos de cidadãos.
 
+## Gerar e publicar uma síntese
+
+Configure `GROQ_API_KEY` no arquivo `.env` dentro da pasta `g4-ia` (não
+versione esse arquivo) e recrie o container para carregar a chave:
+
+```bash
+docker compose up -d --force-recreate g4-ia
+```
+
+O endpoint `POST /summaries` seleciona os 10 relatos mais recentes do tenant
+configurado em `ORION_TENANT` (padrão `natal`), solicita uma síntese ao modelo
+configurado em `GROQ_MODEL` e publica uma entidade `DiscussionSummary` no Orion
+de `ORION_URL` (padrão `http://orion-natal:1026`). O schema exige uma
+municipalidade; se os relatos apontarem para mais de uma, a publicação é
+recusada.
+
+Para acioná-lo de dentro da rede Docker `fala-g1`:
+
+```bash
+curl -i -X POST 'http://g4-ia:8000/summaries'
+```
+
+Se estiver no host do Codespace, acione o endpoint pelo container:
+
+```bash
+docker compose exec -T g4-ia python -c \
+  'from urllib.request import Request, urlopen; request=Request("http://127.0.0.1:8000/summaries", data=b"", method="POST"); response=urlopen(request); print(response.status, response.read().decode())'
+```
+
+O endpoint envia ao Groq somente tema e descrição, removendo padrões comuns
+de e-mail, telefone, CPF, links e @usuários; IDs, localização e pseudônimos
+não são enviados. Essa filtragem não detecta todo dado pessoal: mantenha os
+relatos anonimizados conforme as regras do G3. A chamada ao endpoint aciona
+uma transmissão externa; não a exponha publicamente.
+
 ## Recriar relatos sintéticos
 
 `fixtures/citizenreports.json` contém 50 relatos fictícios, marcados como

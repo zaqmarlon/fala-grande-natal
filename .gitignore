@@ -3,6 +3,7 @@ teste/
 
 # Docker / Python locais
 .env.local
+g4-ia/.env
 __pycache__/
 *.pyc
 .venv/
