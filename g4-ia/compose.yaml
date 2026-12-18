@@ -1,0 +1,13 @@
+services:
+  g4-ia:
+    image: python:3.12-slim
+    command: ["python", "/app/webhook.py"]
+    volumes:
+      - ./webhook.py:/app/webhook.py:ro
+    networks:
+      - g1
+
+networks:
+  g1:
+    external: true
+    name: fala-g1
