@@ -5,7 +5,7 @@ services:
     env_file:
       - .env
     environment:
-      GROQ_MODEL: ${GROQ_MODEL:-llama-3.3-70b-versatile}
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-120b}
       ORION_URL: ${ORION_URL:-http://orion-natal:1026}
       ORION_TENANT: ${ORION_TENANT:-natal}
     volumes:
@@ -13,6 +13,8 @@ services:
       - g4-data:/data
     networks:
       - g1
+    ports:
+      - "8000:8000"
 
 networks:
   g1:
