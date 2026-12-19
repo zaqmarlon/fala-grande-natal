@@ -13,7 +13,7 @@ SUBSCRIPTION_TYPES = {"CitizenReport", "TrafficFlowObserved", "Alert"}
 DEFAULT_NOTIFICATION_LIMIT = 10
 MAX_NOTIFICATION_LIMIT = 100
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_MODEL = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
 ORION_URL = os.environ.get("ORION_URL", "http://orion-natal:1026").rstrip("/")
 ORION_TENANT = os.environ.get("ORION_TENANT", "natal")
 
@@ -202,6 +202,7 @@ def summarize_with_groq(reports):
         headers={
             "Authorization": f"Bearer {api_key}",
             "Content-Type": "application/json",
+            "User-Agent": "fala-grande-natal-g4-ia/1.0",
         },
         method="POST",
     )

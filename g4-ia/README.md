@@ -91,3 +91,16 @@ python replay_citizenreports.py "$ORION_URL" --tenant natal
 
 O script cria as entidades uma a uma e gera IDs novos a cada execução, assim
 é possível repetir sem conflito. Ele não é executado ao iniciar o webhook.
+
+## Testes
+
+Na pasta `g4-ia`, instale as dependências de teste e rode a suíte:
+
+```bash
+python -m pip install -r requirements-test.txt
+python -m unittest -v
+```
+
+O teste de `POST /summaries` valida o JSON enviado ao Orion com o schema
+`../contrato/schemas/DiscussionSummary.schema.json` do repositório. As chamadas
+ao Groq e ao Orion são simuladas.

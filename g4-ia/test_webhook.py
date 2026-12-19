@@ -6,10 +6,21 @@ import unittest
 from contextlib import redirect_stdout
 from datetime import datetime
 from io import BytesIO, StringIO
+from pathlib import Path
 from unittest.mock import patch
+
+from jsonschema import validate
 
 import webhook
 from webhook import WebhookHandler
+
+
+DISCUSSION_SUMMARY_SCHEMA = (
+    Path(__file__).resolve().parent.parent
+    / "contrato"
+    / "schemas"
+    / "DiscussionSummary.schema.json"
+)
 
 
 class WebhookTest(unittest.TestCase):
@@ -200,8 +211,9 @@ class WebhookTest(unittest.TestCase):
                 "webhook.summarize_with_groq",
                 return_value="Resumo sintético dos relatos.",
             ) as summarize,
-            patch("webhook.publish_discussion_summary") as publish,
+            patch("webhook.urlopen") as orion,
         ):
+            orion.return_value.__enter__.return_value.status = 201
             status, _ = self.post("/summaries", b"")
 
         self.assertEqual(status, 201)
@@ -212,8 +224,13 @@ class WebhookTest(unittest.TestCase):
         )
         self.assertEqual(set(reports[0]), {"theme", "description"})
 
-        entity = publish.call_args.args[0]
-        self.assertEqual(entity["type"], "DiscussionSummary")
+        orion.assert_called_once()
+        request = orion.call_args.args[0]
+        self.assertEqual(request.get_method(), "POST")
+        self.assertEqual(request.full_url, f"{webhook.ORION_URL}/ngsi-ld/v1/entities")
+        entity = json.loads(request.data)
+        schema = json.loads(DISCUSSION_SUMMARY_SCHEMA.read_text(encoding="utf-8"))
+        validate(instance=entity, schema=schema)
         self.assertEqual(entity["scope"]["value"], "intra")
         self.assertEqual(
             entity["municipality"]["object"],
